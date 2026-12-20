@@ -1,0 +1,51 @@
+{
+  "n_models": 12,
+  "best_model": "Gradient Boosting",
+  "best_rmse": 18.84209602289835,
+  "best_r2": 0.9217941939650098,
+  "dar_full": {
+    "metrics": {
+      "MAE": 19.076229070189417,
+      "MSE": 1109.9734481417206,
+      "RMSE": 33.31626401836978,
+      "R2": 0.7554919505312607,
+      "sMAPE": 16.14382744374493
+    },
+    "extra": {
+      "n_updates": 2580,
+      "update_rate": 0.344,
+      "mean_reward": -0.17862370544147246,
+      "adapt_delay": 0.012539184952978056,
+      "runtime_s": 6.3254477977752686
+    }
+  },
+  "ablations": {
+    "dar_no_ql": {
+      "rmse": 19.05283628144445,
+      "delta": -14.26342773692533,
+      "pct": -42.81220646186746
+    },
+    "dar_no_gnn": {
+      "rmse": 27.040983444516172,
+      "delta": -6.275280573853607,
+      "pct": -18.835486987357193
+    },
+    "dar_no_pattern": {
+      "rmse": 22.403271177805667,
+      "delta": -10.912992840564112,
+      "pct": -32.75575206916043
+    }
+  },
+  "mode_display": {
+    "dar": "DAR (full)",
+    "dar_no_ql": "DAR (no Q-learning)",
+    "dar_no_gnn": "DAR (no GNN)",
+    "dar_no_pattern": "DAR (no pattern)"
+  },
+  "protocol": {
+    "split": "per_series_chronological_70_15_15",
+    "n_test_rows": 7500,
+    "prequential": true,
+    "leakage_guard": "labels excluded from features"
+  }
+}

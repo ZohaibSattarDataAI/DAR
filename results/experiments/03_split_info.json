@@ -1,0 +1,23 @@
+{
+  "train_rows": 35000,
+  "val_rows": 7500,
+  "test_rows": 7500,
+  "train_range": [
+    "2023-01-01",
+    "2024-11-30"
+  ],
+  "val_range": [
+    "2024-12-01",
+    "2025-04-29"
+  ],
+  "test_range": [
+    "2025-04-30",
+    "2025-09-26"
+  ],
+  "split_method": "per_series_chronological_70_15_15",
+  "series_count": 50,
+  "train_days_per_series": 700,
+  "val_days_per_series": 150,
+  "test_days_per_series": 150,
+  "leakage_guard": "labels (synthetic_anomaly_flag, regime_change_day_*) excluded from features"
+}

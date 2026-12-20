@@ -1,0 +1,39 @@
+{
+  "project_name": "Dynamic Adaptive Regression",
+  "seed": 42,
+  "paths": {
+    "dataset": "data/adaptive_regression_sales_50000.csv",
+    "artifacts": "artifacts",
+    "results": "results"
+  },
+  "split": {
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "chronological_per_series": true
+  },
+  "graph": {
+    "neighbors": 8,
+    "hidden_dimension": 64,
+    "embedding_dimension": 32,
+    "epochs": 300,
+    "learning_rate": 0.01,
+    "dropout": 0.2
+  },
+  "q_learning": {
+    "alpha": 0.1,
+    "gamma": 0.9,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "episodes": 10,
+    "lambda_cost": 0.1,
+    "mu_unnecessary": 0.5
+  },
+  "adaptive_regression": {
+    "warmup_rows": 20,
+    "local_window": 50,
+    "adjust_window": 30,
+    "pending_max": 50,
+    "lambda_reg": 1.0
+  }
+}
