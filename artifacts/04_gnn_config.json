@@ -1,0 +1,27 @@
+{
+  "n_nodes": 50,
+  "in_dim": 99,
+  "hid_dim": 64,
+  "emb_dim": 32,
+  "k_nn": 8,
+  "epochs": 300,
+  "lr": 0.01,
+  "n_edges_directed": 850,
+  "pattern_classes": [
+    "concept_drift_regime",
+    "gradual_decrease",
+    "gradual_increase",
+    "highly_volatile",
+    "holiday_driven",
+    "price_sensitive",
+    "promotion_driven",
+    "rare_unusual",
+    "recurring_pattern",
+    "stable_seasonal",
+    "strong_weekly_annual",
+    "sudden_decrease",
+    "sudden_increase",
+    "temp_demand_shock"
+  ],
+  "silhouette": 0.5472318530082703
+}

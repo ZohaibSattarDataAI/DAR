@@ -1,0 +1,86 @@
+[
+  {
+    "err_level": 0,
+    "drift": 0,
+    "best_action": "keep_current",
+    "Q_sum": {
+      "keep_current": 4.648,
+      "update_coefficients": -12.045,
+      "adjust_slope_intercept": -11.465,
+      "update_local_region": -12.028,
+      "change_fitting_strategy": -12.313,
+      "pattern_specific_model": -12.775,
+      "delay_learning": -10.834
+    }
+  },
+  {
+    "err_level": 0,
+    "drift": 1,
+    "best_action": "update_coefficients",
+    "Q_sum": {
+      "keep_current": 7.844,
+      "update_coefficients": 12.793,
+      "adjust_slope_intercept": 3.545,
+      "update_local_region": 10.262,
+      "change_fitting_strategy": 9.392,
+      "pattern_specific_model": 11.294,
+      "delay_learning": 3.542
+    }
+  },
+  {
+    "err_level": 1,
+    "drift": 0,
+    "best_action": "keep_current",
+    "Q_sum": {
+      "keep_current": 5.1,
+      "update_coefficients": -11.089,
+      "adjust_slope_intercept": -11.224,
+      "update_local_region": -11.712,
+      "change_fitting_strategy": -12.319,
+      "pattern_specific_model": -12.203,
+      "delay_learning": -10.114
+    }
+  },
+  {
+    "err_level": 1,
+    "drift": 1,
+    "best_action": "pattern_specific_model",
+    "Q_sum": {
+      "keep_current": 9.009,
+      "update_coefficients": 15.143,
+      "adjust_slope_intercept": 11.476,
+      "update_local_region": 14.011,
+      "change_fitting_strategy": 11.335,
+      "pattern_specific_model": 15.225,
+      "delay_learning": 4.343
+    }
+  },
+  {
+    "err_level": 2,
+    "drift": 0,
+    "best_action": "keep_current",
+    "Q_sum": {
+      "keep_current": 7.536,
+      "update_coefficients": -9.704,
+      "adjust_slope_intercept": -9.692,
+      "update_local_region": -10.302,
+      "change_fitting_strategy": -10.371,
+      "pattern_specific_model": -10.682,
+      "delay_learning": -9.377
+    }
+  },
+  {
+    "err_level": 2,
+    "drift": 1,
+    "best_action": "update_local_region",
+    "Q_sum": {
+      "keep_current": 13.32,
+      "update_coefficients": 16.496,
+      "adjust_slope_intercept": 15.528,
+      "update_local_region": 24.118,
+      "change_fitting_strategy": 16.248,
+      "pattern_specific_model": 21.023,
+      "delay_learning": 8.244
+    }
+  }
+]

@@ -1,0 +1,277 @@
+{
+  "pattern_types": [
+    "concept_drift_regime",
+    "gradual_decrease",
+    "gradual_increase",
+    "highly_volatile",
+    "holiday_driven",
+    "price_sensitive",
+    "promotion_driven",
+    "rare_unusual",
+    "recurring_pattern",
+    "stable_seasonal",
+    "strong_weekly_annual",
+    "sudden_decrease",
+    "sudden_increase",
+    "temp_demand_shock"
+  ],
+  "n_stores": 10,
+  "n_products": 5,
+  "n_series": 50,
+  "date_range": [
+    "2023-01-01",
+    "2025-09-26"
+  ],
+  "target_stats": {
+    "mean": 123.21426,
+    "std": 60.07051524657034,
+    "skew": 1.1669058007031465,
+    "min": 0.0,
+    "max": 616.0
+  },
+  "pattern_summary": {
+    "concept_drift_regime": {
+      "n_obs": 3000,
+      "n_series": 3,
+      "mean_sales": 147.35,
+      "std_sales": 71.7,
+      "median_sales": 120.0,
+      "n_anomalies": 11,
+      "anomaly_rate_%": 0.367
+    },
+    "gradual_decrease": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 113.34,
+      "std_sales": 48.59,
+      "median_sales": 113.0,
+      "n_anomalies": 18,
+      "anomaly_rate_%": 0.45
+    },
+    "gradual_increase": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 164.62,
+      "std_sales": 68.77,
+      "median_sales": 146.0,
+      "n_anomalies": 13,
+      "anomaly_rate_%": 0.325
+    },
+    "highly_volatile": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 119.56,
+      "std_sales": 60.52,
+      "median_sales": 107.0,
+      "n_anomalies": 16,
+      "anomaly_rate_%": 0.4
+    },
+    "holiday_driven": {
+      "n_obs": 3000,
+      "n_series": 3,
+      "mean_sales": 108.19,
+      "std_sales": 50.14,
+      "median_sales": 102.0,
+      "n_anomalies": 11,
+      "anomaly_rate_%": 0.367
+    },
+    "price_sensitive": {
+      "n_obs": 3000,
+      "n_series": 3,
+      "mean_sales": 130.3,
+      "std_sales": 52.64,
+      "median_sales": 129.0,
+      "n_anomalies": 8,
+      "anomaly_rate_%": 0.267
+    },
+    "promotion_driven": {
+      "n_obs": 3000,
+      "n_series": 3,
+      "mean_sales": 129.1,
+      "std_sales": 49.72,
+      "median_sales": 115.0,
+      "n_anomalies": 12,
+      "anomaly_rate_%": 0.4
+    },
+    "rare_unusual": {
+      "n_obs": 3000,
+      "n_series": 3,
+      "mean_sales": 103.59,
+      "std_sales": 42.4,
+      "median_sales": 88.0,
+      "n_anomalies": 38,
+      "anomaly_rate_%": 1.267
+    },
+    "recurring_pattern": {
+      "n_obs": 3000,
+      "n_series": 3,
+      "mean_sales": 121.02,
+      "std_sales": 52.44,
+      "median_sales": 121.0,
+      "n_anomalies": 16,
+      "anomaly_rate_%": 0.533
+    },
+    "stable_seasonal": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 102.25,
+      "std_sales": 47.85,
+      "median_sales": 86.0,
+      "n_anomalies": 19,
+      "anomaly_rate_%": 0.475
+    },
+    "strong_weekly_annual": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 113.97,
+      "std_sales": 45.71,
+      "median_sales": 110.0,
+      "n_anomalies": 19,
+      "anomaly_rate_%": 0.475
+    },
+    "sudden_decrease": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 103.56,
+      "std_sales": 59.84,
+      "median_sales": 86.0,
+      "n_anomalies": 21,
+      "anomaly_rate_%": 0.525
+    },
+    "sudden_increase": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 156.85,
+      "std_sales": 76.71,
+      "median_sales": 141.0,
+      "n_anomalies": 21,
+      "anomaly_rate_%": 0.525
+    },
+    "temp_demand_shock": {
+      "n_obs": 4000,
+      "n_series": 4,
+      "mean_sales": 111.36,
+      "std_sales": 49.64,
+      "median_sales": 112.0,
+      "n_anomalies": 202,
+      "anomaly_rate_%": 5.05
+    }
+  },
+  "anomaly_rate_by_pattern_pct": {
+    "concept_drift_regime": 0.367,
+    "gradual_decrease": 0.45,
+    "gradual_increase": 0.325,
+    "highly_volatile": 0.4,
+    "holiday_driven": 0.367,
+    "price_sensitive": 0.267,
+    "promotion_driven": 0.4,
+    "rare_unusual": 1.267,
+    "recurring_pattern": 0.533,
+    "stable_seasonal": 0.475,
+    "strong_weekly_annual": 0.475,
+    "sudden_decrease": 0.525,
+    "sudden_increase": 0.525,
+    "temp_demand_shock": 5.05
+  },
+  "weekly_seasonality_mean": {
+    "0": 121.483,
+    "1": 131.676,
+    "2": 134.634,
+    "3": 126.691,
+    "4": 114.029,
+    "5": 115.156,
+    "6": 118.775
+  },
+  "monthly_seasonality_mean": {
+    "1": 101.546,
+    "2": 109.133,
+    "3": 117.64,
+    "4": 131.506,
+    "5": 141.805,
+    "6": 140.728,
+    "7": 140.266,
+    "8": 130.306,
+    "9": 122.601,
+    "10": 115.309,
+    "11": 110.032,
+    "12": 103.333
+  },
+  "per_series_cv_by_pattern_mean": {
+    "concept_drift_regime": 0.196,
+    "gradual_decrease": 0.268,
+    "gradual_increase": 0.22,
+    "highly_volatile": 0.376,
+    "holiday_driven": 0.273,
+    "price_sensitive": 0.281,
+    "promotion_driven": 0.352,
+    "rare_unusual": 0.235,
+    "recurring_pattern": 0.28,
+    "stable_seasonal": 0.19,
+    "strong_weekly_annual": 0.31,
+    "sudden_decrease": 0.344,
+    "sudden_increase": 0.29,
+    "temp_demand_shock": 0.291
+  },
+  "correlation_top_pairs": [
+    {
+      "f1": "day_of_year",
+      "f2": "month",
+      "corr": 0.996,
+      "abs_corr": 0.996
+    },
+    {
+      "f1": "sales_roll_mean_14",
+      "f2": "sales_roll_mean_7",
+      "corr": 0.989,
+      "abs_corr": 0.989
+    },
+    {
+      "f1": "sales_roll_mean_28",
+      "f2": "sales_roll_mean_7",
+      "corr": 0.979,
+      "abs_corr": 0.979
+    },
+    {
+      "f1": "day_of_year",
+      "f2": "quarter",
+      "corr": 0.966,
+      "abs_corr": 0.966
+    },
+    {
+      "f1": "sales_roll_std_14",
+      "f2": "sales_roll_std_7",
+      "corr": 0.841,
+      "abs_corr": 0.841
+    },
+    {
+      "f1": "sales_lag_14",
+      "f2": "sales_lag_7",
+      "corr": 0.82,
+      "abs_corr": 0.82
+    },
+    {
+      "f1": "sales_lag_28",
+      "f2": "sales_lag_7",
+      "corr": 0.802,
+      "abs_corr": 0.802
+    },
+    {
+      "f1": "sales_roll_std_28",
+      "f2": "sales_roll_std_7",
+      "corr": 0.737,
+      "abs_corr": 0.737
+    },
+    {
+      "f1": "sales_roll_mean_28",
+      "f2": "unit_price",
+      "corr": 0.672,
+      "abs_corr": 0.672
+    },
+    {
+      "f1": "sales_roll_mean_14",
+      "f2": "unit_price",
+      "corr": 0.666,
+      "abs_corr": 0.666
+    }
+  ]
+}

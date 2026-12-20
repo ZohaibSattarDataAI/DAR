@@ -1,0 +1,129 @@
+{
+  "mode": "dar",
+  "warmup_rows": 20,
+  "local_k": 50,
+  "adjust_k": 30,
+  "pending_max": 50,
+  "n_test_rows": 7500,
+  "metrics": {
+    "MAE": 19.076229070189417,
+    "MSE": 1109.9734481417206,
+    "RMSE": 33.31626401836978,
+    "R2": 0.7554919505312607,
+    "sMAPE": 16.14382744374493
+  },
+  "mean_real_reward": -0.17862370544147246,
+  "std_real_reward": 21.918578191300004,
+  "action_distribution": {
+    "keep_current": 4920,
+    "update_coefficients": 1078,
+    "adjust_slope_intercept": 0,
+    "update_local_region": 230,
+    "change_fitting_strategy": 54,
+    "pattern_specific_model": 1218,
+    "delay_learning": 0
+  },
+  "unique_states_visited": 121,
+  "per_pattern_mae": [
+    {
+      "pattern": "holiday_driven",
+      "n": 450,
+      "DAR_MAE": 8.348982814743872,
+      "Base_MAE": 12.105052726515277,
+      "improvement_%": 31.03
+    },
+    {
+      "pattern": "sudden_increase",
+      "n": 600,
+      "DAR_MAE": 8.677917780765538,
+      "Base_MAE": 10.263791686681019,
+      "improvement_%": 15.45
+    },
+    {
+      "pattern": "strong_weekly_annual",
+      "n": 600,
+      "DAR_MAE": 8.75660421456392,
+      "Base_MAE": 12.037502366064194,
+      "improvement_%": 27.26
+    },
+    {
+      "pattern": "rare_unusual",
+      "n": 450,
+      "DAR_MAE": 8.830980608069998,
+      "Base_MAE": 9.138053429792965,
+      "improvement_%": 3.36
+    },
+    {
+      "pattern": "stable_seasonal",
+      "n": 600,
+      "DAR_MAE": 10.463206920720022,
+      "Base_MAE": 9.743457584541787,
+      "improvement_%": -7.39
+    },
+    {
+      "pattern": "gradual_decrease",
+      "n": 600,
+      "DAR_MAE": 10.471111917383709,
+      "Base_MAE": 9.619135143732008,
+      "improvement_%": -8.86
+    },
+    {
+      "pattern": "gradual_increase",
+      "n": 600,
+      "DAR_MAE": 12.609137146019444,
+      "Base_MAE": 11.583378988359462,
+      "improvement_%": -8.86
+    },
+    {
+      "pattern": "temp_demand_shock",
+      "n": 600,
+      "DAR_MAE": 13.651447150707414,
+      "Base_MAE": 8.798741454598014,
+      "improvement_%": -55.15
+    },
+    {
+      "pattern": "promotion_driven",
+      "n": 450,
+      "DAR_MAE": 15.853342834920463,
+      "Base_MAE": 23.186611277630348,
+      "improvement_%": 31.63
+    },
+    {
+      "pattern": "sudden_decrease",
+      "n": 600,
+      "DAR_MAE": 25.72393215412785,
+      "Base_MAE": 10.612737767559068,
+      "improvement_%": -142.39
+    },
+    {
+      "pattern": "concept_drift_regime",
+      "n": 450,
+      "DAR_MAE": 26.231326073458312,
+      "Base_MAE": 12.032468966890818,
+      "improvement_%": -118.0
+    },
+    {
+      "pattern": "price_sensitive",
+      "n": 450,
+      "DAR_MAE": 27.69877768513984,
+      "Base_MAE": 14.135210974775566,
+      "improvement_%": -95.96
+    },
+    {
+      "pattern": "recurring_pattern",
+      "n": 450,
+      "DAR_MAE": 34.68118720478759,
+      "Base_MAE": 17.52096877826522,
+      "improvement_%": -97.94
+    },
+    {
+      "pattern": "highly_volatile",
+      "n": 600,
+      "DAR_MAE": 56.86605817723972,
+      "Base_MAE": 36.02406327554722,
+      "improvement_%": -57.86
+    }
+  ],
+  "nb05_driver_model": "Online Linear Regression",
+  "nb05_driver_is_online": true
+}

@@ -1,0 +1,15 @@
+{
+  "best_baseline_name": "Gradient Boosting",
+  "test_rmse": 18.84209602289835,
+  "test_r2": 0.9217941939650098,
+  "all_models": [
+    "Gradient Boosting",
+    "Random Forest",
+    "XGBoost",
+    "Lasso Regression",
+    "Ridge Regression",
+    "Online Linear Regression",
+    "Linear Regression",
+    "Polynomial Regression"
+  ]
+}
